@@ -1,0 +1,68 @@
+
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>JavaScript Drawing Application</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>JavaScript Drawing Application</h1>
+    <p class="subtitle">Create your own drawings using HTML5 Canvas</p>
+
+    <div class="toolbar">
+
+        <div class="tool">
+            <label>Select Shape</label>
+            <select id="shape">
+                <option value="freehand">Freehand</option>
+                <option value="line">Line</option>
+                <option value="rectangle">Rectangle</option>
+                <option value="circle">Circle</option>
+                <option value="square">Square</option>
+                <option value="triangle">Triangle</option>
+                <option value="diamond">Diamond</option>
+                <option value="pentagon">Pentagon</option>
+                <option value="hexagon">Hexagon</option>
+                <option value="star">Star</option>
+                <option value="oval">Oval</option>
+                <option value="arrow">Arrow</option>
+                <option value="heart">Heart</option>
+            </select>
+        </div>
+
+        <div class="tool">
+            <label>Drawing Color</label>
+            <input type="color" id="color" value="#2563eb">
+        </div>
+
+        <div class="tool">
+            <label>Brush Size</label>
+            <input type="range" id="size" min="1" max="20" value="3">
+            <span id="sizeValue">3</span>
+        </div>
+
+        <button id="eraser">Eraser</button>
+        <button id="undo">Undo</button>
+        <button id="clear">Clear</button>
+        <button id="save">Save PNG</button>
+
+    </div>
+
+    <div class="canvas-container">
+        <canvas id="canvas" width="1000" height="550"></canvas>
+    </div>
+
+    <p class="instruction">
+        Select a shape and drag your mouse on the canvas to draw.
+    </p>
+
+</div>
+
+<script src="{% static 'js/script.js' %}"></script>
+
+</body>
+</html>
