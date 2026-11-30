@@ -1,5 +1,3 @@
-@@ -1 +1,23 @@
-# JSdrawing
 # JSdrawing
 Ex.No:07 JAVASCRIPT-BASED DRAWING APPLICATION
 Date:
