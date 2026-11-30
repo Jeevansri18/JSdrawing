@@ -1,0 +1,151 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #eef2ff;
+    color: #1e293b;
+}
+
+.main-container {
+    width: 95%;
+    max-width: 1200px;
+    margin: 25px auto;
+}
+
+header {
+    text-align: center;
+    padding: 20px;
+    background: #1e293b;
+    color: white;
+    border-radius: 12px;
+    margin-bottom: 20px;
+}
+
+header h1 {
+    margin-bottom: 8px;
+}
+
+.toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    padding: 20px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px #00000015;
+}
+
+.tool-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.tool-group label {
+    font-weight: bold;
+    font-size: 14px;
+}
+
+select {
+    padding: 10px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    min-width: 140px;
+}
+
+input[type="color"] {
+    width: 55px;
+    height: 35px;
+    cursor: pointer;
+}
+
+input[type="range"] {
+    width: 120px;
+    cursor: pointer;
+}
+
+.actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    margin: 20px 0;
+}
+
+button {
+    border: none;
+    background: #2563eb;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #1d4ed8;
+    transform: translateY(-2px);
+}
+
+#clear {
+    background: #dc2626;
+}
+
+#clear:hover {
+    background: #b91c1c;
+}
+
+#download {
+    background: #059669;
+}
+
+#download:hover {
+    background: #047857;
+}
+
+.canvas-container {
+    background: white;
+    padding: 10px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px #00000020;
+    overflow: auto;
+}
+
+canvas {
+    display: block;
+    background: white;
+    border: 2px solid #cbd5e1;
+    cursor: crosshair;
+    max-width: 100%;
+    height: auto;
+    touch-action: none;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #64748b;
+}
+
+@media (max-width: 600px) {
+    .main-container {
+        width: 98%;
+    }
+
+    .toolbar {
+        gap: 15px;
+    }
+
+    button {
+        padding: 10px 13px;
+    }
+}

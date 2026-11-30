@@ -1,0 +1,93 @@
+
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>JS Drawing Studio</title>
+
+    <link rel="stylesheet" href="{% static 'style.css' %}">
+</head>
+
+<body>
+
+    <div class="main-container">
+
+        <header>
+            <h1>🎨 JS Drawing Studio</h1>
+            <p>Create your own drawings with simple tools</p>
+        </header>
+
+        <div class="toolbar">
+
+            <div class="tool-group">
+                <label>Drawing Tools</label>
+                <select id="tool">
+                    <option value="pencil">Pencil</option>
+                    <option value="line">Line</option>
+                    <option value="rectangle">Rectangle</option>
+                    <option value="square">Square</option>
+                    <option value="circle">Circle</option>
+                    <option value="ellipse">Ellipse</option>
+                    <option value="triangle">Triangle</option>
+                    <option value="star">Star</option>
+                    <option value="diamond">Diamond</option>
+                    <option value="pentagon">Pentagon</option>
+                    <option value="hexagon">Hexagon</option>
+                    <option value="arrow">Arrow</option>
+                    <option value="eraser">Eraser</option>
+                </select>
+            </div>
+
+            <div class="tool-group">
+                <label>Choose Color</label>
+                <input type="color" id="color" value="#2563eb">
+            </div>
+
+            <div class="tool-group">
+                <label>Brush Size</label>
+                <input type="range" id="size"
+                       min="1" max="30" value="5">
+                <span id="sizeValue">5</span>
+            </div>
+
+            <div class="tool-group">
+                <label>Fill Shape</label>
+                <input type="checkbox" id="fill">
+            </div>
+
+        </div>
+
+        <div class="actions">
+
+            <button id="undo">↶ Undo</button>
+
+            <button id="redo">↷ Redo</button>
+
+            <button id="clear">🗑 Clear</button>
+
+            <button id="download">⬇ Download</button>
+
+        </div>
+
+        <div class="canvas-container">
+
+            <canvas id="canvas"
+                    width="1000"
+                    height="550">
+            </canvas>
+
+        </div>
+
+        <footer>
+            <p>JS Drawing Application | HTML5 Canvas</p>
+        </footer>
+
+    </div>
+
+    <script src="{% static 'script.js' %}"></script>
+
+</body>
+</html>
